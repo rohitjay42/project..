@@ -1,0 +1,175 @@
+*{
+  margin: 0px;
+  padding: 0%;
+}
+
+body, html {
+ margin: 0;
+ font-family: Arial; 
+ background-color: rgb(80, 140, 200);
+ 
+}
+
+  
+                                                        /* navbar section */
+
+.navbar {
+  height: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(28, 28, 98);
+  padding: 5px 20px;
+  margin-left: -20px;
+  color: white;
+}
+
+
+.brand-logo {
+  font-size: 1.5em;
+}
+
+.navbar-links ul {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.navbar-links li {
+  margin-left: 20px;
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: rgb(175, 160, 250);
+  font-size: 25px;
+}
+
+.navbar-links a:hover{
+  color:rgba(255, 255, 255);
+  font-size: 27px;
+}
+
+.toggle-button {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.toggle-button .bar {
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  margin: 4px 0;
+}
+
+@media (max-width: 768px) {
+  .navbar-links {
+      display: none;
+      width: 100%;
+  }
+
+  .navbar-links ul {
+      width: 100%;
+      flex-direction: column;
+  }
+
+  .navbar-links li {
+      text-align: center;
+      margin: 10px 0;
+    
+  }
+
+  .toggle-button {
+      display: flex;
+  }
+}
+
+h1{
+  font-size: 40px;
+  margin-left: 12px;
+  margin-top: 5%;
+  color: white;
+  text-align: center;
+}
+
+h2{
+  font-size: 4vh;
+  color: rgb(0, 0, 0);
+  text-align: center;
+}
+
+p{
+
+  margin-left: 43%;
+  margin-bottom: 5%;
+  margin-top: 7px;
+  font-size: 20px;
+
+}
+
+p2{
+
+  font-size: 25px;
+}
+
+h2#title{
+
+  color: #40b736;
+}
+.Rescue{
+  background-color: whitesmoke;
+  height: 50vh;
+  /* width: 50vh; */
+}  
+
+.Feeding-Drives{
+  background-color: whitesmoke;
+  height: 50vh;
+  /* width: 50vh; */
+}  
+.Promoting-Co-Living{
+  background-color: whitesmoke;
+  height: 50vh;
+  /* width: 50vh; */
+}  
+
+.Rescue{
+width: 100vh;
+margin-left: 53vh;
+margin-bottom: 7vh;
+margin-top: 7vh;
+border-radius: 20px;
+padding: 20px;
+font-family: 'Century Gothic';
+font-size: large;
+border:solid rgb(0, 0, 0) 3px;
+}
+
+.Feeding-Drives{
+width: 100vh;
+margin-left: 53vh;
+margin-bottom: 7vh;
+border-radius: 20px;
+padding: 20px;
+font-family: 'Century Gothic';
+font-size: large;
+border:solid rgb(0, 0, 0) 3px;
+}
+
+.Promoting-Co-Living{
+width: 100vh;
+margin-left: 53vh;
+margin-bottom: 7vh;
+border-radius: 20px;
+padding: 20px;
+font-family: 'Century Gothic';
+font-size: large;
+border:solid rgb(0, 0, 0) 3px;
+}
+
+#title{
+color: black;
+padding-bottom: 5vh;
+}

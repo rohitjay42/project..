@@ -1,0 +1,291 @@
+*{
+
+  margin: 0px;
+  padding: 0%;
+}
+
+body, html {
+margin: 0;
+ font-family: Arial; 
+ background-color: rgb(255, 255, 255);
+ 
+}
+  
+                                                        /* navbar section */
+
+.navbar {
+  height: 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(28, 28, 98);
+  padding: 5px 20px;
+  margin-left: -20px;
+  color: white;
+}
+
+.brand-logo {
+  font-size: 1.5em;
+}
+
+.navbar-links ul {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.navbar-links li {
+  margin-left: 20px;
+  
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: rgb(175, 160, 250);
+  font-size: 25px;
+}
+
+.navbar-links a:hover{
+  color:rgba(255, 255, 255);
+  font-size: 27px;
+  /* transition: font-size 4s ease in 3s; */
+}
+
+.toggle-button {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.toggle-button .bar {
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  margin: 4px 0;
+}
+
+@media (max-width: 768px) {
+  .navbar-links {
+      display: none;
+      width: 100%;
+  }
+
+  .navbar-links ul {
+      width: 100%;
+      flex-direction: column;
+  }
+
+  .navbar-links li {
+      text-align: center;
+      margin: 10px 0;
+    
+  }
+
+  .toggle-button {
+      display: flex;
+  }
+}
+
+
+
+                                                        /* main section */
+
+  .main h1{
+    padding-top: 20vh;
+    font-size: 40px;
+    color: rgb(89, 52, 159);
+    text-align: center;
+  }
+
+  .main h2{
+    /* font-size: 40px; */
+    color: rgb(89, 52, 159);
+    text-align: center;
+  }
+
+                                                    /* search button */
+
+  .search-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+input[type="text"] {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #000000;
+    border-radius: 4px;
+}
+
+button {
+    padding: 10px 15px;
+    font-size: 16px;
+    margin-left: 10px;
+    border: none;
+    background-color:black;
+    color: rgb(255, 255, 255);
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: black ;
+}
+
+
+#searchResult {
+    margin-top: 20px;
+    text-align: center;
+}
+
+
+
+
+  .main{
+    padding: 0px 0px 0px 0px;
+    background-image: url(petwell.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    height: 500px;
+    width: 100%;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+  }
+  
+  .info{
+  display:flex;
+  margin: 0%;
+  height: 240px;
+  background-color:rgb(28, 28, 98);
+  justify-content: center;
+  }
+  
+  .info div{
+    margin: 20px;
+    height: 200px;
+    width: 200px;
+    justify-content: center;
+  }
+  
+  .Vets, .Hospitals, .Animals, .Members {
+    height: 200px;
+    width: 250px;
+    display: flex;
+    flex-direction: column; /* Stack title and number vertically */
+    justify-content: center; /* Center vertically */
+    align-items: center; /* Center horizontally */
+    background-color: rgb(255, 255, 255);
+    border-radius: 15%;
+    font-size: 25px; /* For title */
+    font-weight: bold; /* Optional: Make title bold */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Optional: Add shadow for effect */
+    text-align: center; /* Ensure the text is aligned correctly */
+}
+
+
+.title {
+    font-size: 18px; /* Title size */
+    margin-bottom: 10px; /* Space between title and number */
+    display: block; /* Ensure it's treated as a block element */
+}
+
+.count {
+    font-size: 40px; /* Number size */
+    font-weight: bold;
+    color:#40b736; /* Optional: green color for numbers */
+    opacity: 0; /* Start hidden for animation */
+}
+
+.video-container {
+  display: flex; /* Use flexbox to place video and text side by side */
+  justify-content: space-between; /* Space out the video and text */
+  align-items: center; /* Vertically center the content */
+  gap: 10px; /* Add space between the video and text */
+  padding: 20px;
+}
+
+.video {
+  flex: 2; /* Allow the video to take up available space */
+}
+
+.video video {
+  width: 40%; /* Make the video fill the container */
+  height: 80%; /* Make the video fill the container */
+  border-radius: 10px; /* Optional: Rounded corners for the video */
+  margin-left: 35%;
+  margin-right: 0%;
+}
+
+.text {
+  flex: 1; /* Allow the text to take up available space */
+  max-width: 400px; /* Limit the width of the text */
+}
+
+.text h2 {
+  margin: 10px ; /* Space below the heading */
+  margin-left: -50%;
+  line-height: -4.5;
+  font-size: 24px;
+  color: #333;
+}
+
+.text p {
+  margin-left: -50%;
+  font-size: 16px;
+  color: #666;
+  line-height: 3.5;
+}
+
+.users{
+  height: 60vh;
+  background-color:rgb(53, 53, 139);
+}
+   
+.user-photo{
+ height: 30vh;
+ width: 30vh;
+ background-color:rgb(239, 239, 247);
+ display: inline-block;
+ margin-top: 30px;
+ margin-left: 200px;
+ border-radius: 20px;
+}
+
+ 
+                                                          /* user section */
+
+
+#line {
+  padding-top: 3vh;
+  background-color: rgb(28, 28, 98);
+  height: 7vh;
+  text-align: center;
+  
+}
+
+h2#line {
+
+  color: white;
+
+}
+
+h3{
+
+  color: black;
+  font-size: 20px;
+  margin-right: 8%;
+  margin-bottom: 5px;
+}
+
+p{
+
+  color: black;
+  font-size: 20px;
+  margin-left: 14%;
+
+}
+

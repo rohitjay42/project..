@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetWell</title>
+    <!-- links -->
+   <link rel="stylesheet" href="style.css"> 
+   <link rel="stylesheet" href="footer.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"/>
+
+   <style>
+    .container {
+      display: flex; /* Use flexbox for easy side-by-side layout */
+      height: 260px; /* Example height for the container */
+    }
+  
+    .left-side {
+      width: 50%; /* Adjust the width as needed */
+      height: 90%; /* Make the left side take the full height of the container */
+      margin-top: 10px;
+      background-color: whitesmoke; /* Example background color */
+      padding: 20px;
+      box-sizing: border-box; /* Include padding in the width */
+    }
+  
+    .right-side {
+      width: 40%; /* Adjust the width as needed */
+      height: 90%; /* Make the left side take the full height of the container */
+      margin-top: 10px;
+      background-color: lightgreen; /* Example background color */
+      padding: 20px;
+      box-sizing: border-box; /* Include padding in the width */
+    }
+
+   /* styling for the upload area */
+   .upload-area {
+    margin-bottom: 20px;
+    color: black;
+    border: 2px dashed grey;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.7);
+    padding: 15px;
+    text-align: center;
+  }
+
+  .preview-image {
+    max-width: 100%;
+    height: auto;
+    margin-top: 10px;
+  }
+  
+    .slider {
+      width: 70%;
+      max-width: 600px;
+      height: 234px;
+      margin: -20px auto;
+      overflow: hidden;
+      position: relative;
+      border-radius: 0px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.7);
+    }
+
+    .slides {
+      display: flex;
+      width: 400%;
+      height: 100%;
+      margin-bottom: 20px;
+      animation: slide 12s infinite;
+    }
+
+    .slides img {
+      width: 100%;
+      height: 100%;
+      margin-bottom: 20px;
+      object-fit: cover;
+    }
+
+    @keyframes slide {
+      0% { margin-left: 0%; }
+      25% { margin-left: 0%; }
+      30% { margin-left: -100%; }
+      50% { margin-left: -100%; }
+      55% { margin-left: -200%; }
+      75% { margin-left: -200%; }
+      80% { margin-left: -300%; }
+      100% { margin-left: -300%; }
+    }
+
+  
+  </style>
+   
+</head>
+      <body>
+
+    <nav class="navbar">  
+      <div class="brand-logo"><img src="Petwell_logo.png" alt="" text-align="left" style="width:60px;height:66px;">
+    </div>
+      <a href="javascript:void(0);" class="toggle-button" onclick="toggleNavbar()">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+      </a>
+      <div class="navbar-links" id="navbarLinks">
+          <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="What_we_do.html">What We Do</a></li>
+              <li><a href="Contact_Us.html">Contact Us</a></li>
+              <li><a href="About_Us.html">About Us</a></li>
+              
+          </ul>   
+      </div>
+  </nav>
+    
+ <div class="main">
+  <h1>A STEP TOWARDS CURING ANIMALS</h1>
+  <h2>if you are comassionate towards wounded animals feel free to join our drive</h2>
+  <!-- <button class="search">search vet in your city</button> -->
+        <div class="search-container">
+             <input type="text" id="searchInput" placeholder="search vet in your city">
+             <button onclick="performSearch()">Go</button>
+        </div>
+        <div id="searchResult"></div>
+ </div>      
+ <div class="info">
+
+<div class="Vets">
+  <div class="title">Vets</div>
+  <div class="count" id="countVets">0</div>
+</div>
+<div class="Hospitals">
+  <div class="title">Hospitals</div>
+  <div class="count" id="countHospitals">0</div>
+</div>
+<div class="Animals">
+  <div class="title">Animals</div>
+  <div class="count" id="countAnimals">0</div>
+</div>
+<div class="Members">
+  <div class="title">Members</div>
+  <div class="count" id="countMembers">0</div>
+</div>
+
+ 
+</div>
+<div> 
+
+  <div class="video-container">
+    <div class="video">
+      <video controls>
+        <source src="The Vets - Bringing Pet Care Home _ TV Commercial by Filmkraft(720P_HD).mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </div>
+    <div class="text">
+      <h2>WHAT CAN YOU DO ?</h2>
+      <p>Watch our tips to revive animals!</p>
+    </div>
+  </div>
+</div>
+<h2 id="line">Every Effort Counts And Needs To Be Appreciated</h2>
+
+<div class="container">
+
+  <div class="left-side">
+    <div class="slider">
+      <div class="slides">
+        <img src="Home 1.jpg" alt="">
+        <img src="Home 2.jpg" alt="">
+        <img src="Home 3.jpg" alt="">
+        <img src="Home 4.jpg" alt="">
+        <img src="Home 5.jpg" alt="">
+        <img src="Home 6.jpg" alt="">
+      </div>
+    </div>
+  
+
+ 
+  </div>
+  <div class="right-side">
+    <div class="upload-area">
+      <h3>Upload Yours</h3>
+      <input type="file" id="imageUpload" name="image" accept="image/*">
+      <div id="imagePreview"></div>
+    </div>
+    <p>See Our Esteemed Group Who Joined Our Crucule!</p>
+  </div>
+
+</div>
+
+  <div class="footer">
+
+		<footer>
+		<div class="content">
+			<div class="top">
+				<div class="logo-details">
+					<i class=""></i>
+					<span class="logo_name"></span>
+				</div>
+				<div class="media-icons">
+					<a href="https://www.facebook.com/"><i class="fa-brands fa-facebook-f"></i></a>
+					<a href="https://www.twitter.com/"><i class="fa-brands fa-twitter"></i></a>
+					<a href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+					<a href="https://www.linkedin.com//"><i class="fa-brands fa-linkedin-in"></i></a>
+					<a href="https://www.youtube.com/"><i class="fab fa-youtube"></i></a>
+				</div>
+			</div>
+			<div class="link-boxes">
+				<ul class="box">
+					<li class="link_name">Quick Access</li>
+					<li><a href="index.html">Home</a></li>
+					<li><a href="What_we_do.html">What We Do</a></li>
+					<li><a href="Contact_Us.html">Contact Us</a></li>
+					<li><a href="About_Us.html">About Us</a></li>
+				</ul>
+				<ul class="box">
+					<li class="link_name">Our Courses</li>
+					<li><a>Donate A Bed For Injured An Stray Animals</a></li>
+					<li><a>Care For Animals, Protect Sacared</a></li>
+					<li><a>Neauter Today, Save Tommorrow</a></li>
+					<li><a>We Should Have Respect For Animals It Is Better Human Beings Of Us All.</a></li>
+				</ul>
+				<ul class="box">
+					<li class="link_name">Inquiry</li>
+					<li><a href="#">+91 98 76 54 321</a></li>
+					<li><a href="#">petwell7@.in</a></li>
+					<li><a href="https://maps.app.goo.gl/zuV8xmT7BYsxND2m8">Laxmi Vidyapeeth, Sarigam 396155 Gujarat</a></li>
+					
+				</ul>
+				<ul class="box">
+					<li class="link_name">Support</li>
+					<li><a href="f1.html">FAQ's</a></li>
+					<li><a href="f2.html">Customber Support</a></li>
+				
+				</ul>
+				<ul class="box input-box">
+					<li class="link_name">DONATE FOR ANIMAL MATTERS</li>
+					<li><input type="text" placeholder="DONATION AMOUNT"></li>
+					<li><input type="button" value="Donate Now"></li>
+				</ul>
+			</div>
+		</div>
+		<div class="bottom-details">
+			<div class="bottom_text">
+				<span class="copyright_text">Copyright &#169; 2025 <a href="#"></a>All rights reserved</span>
+				<span class="policy_terms">
+					<a href="f3.html">Privacy policy</a>
+					<a href="f4.html">Terms & condition</a>
+				</span>
+			</div>
+		</div>
+	</footer>
+
+<script src="script.js"></script>
+    
+  </div>
+</body>
+</html>
